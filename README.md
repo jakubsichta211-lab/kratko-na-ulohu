@@ -1,1 +1,0 @@
-# kratko-na-ulohu
